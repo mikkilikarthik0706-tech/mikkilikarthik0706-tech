@@ -105,8 +105,7 @@ I focus on the intersection of business operations and practical technology—de
 
 Open to internships and collaborations in digital operations, workflow automation, marketing, and early-stage startup growth.
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LINKEDIN-27272A?style=for-the-badge&logo=linkedin&logoColor=E4E4E7" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/karthik-mikkili-706906435"><img src="https://img.shields.io/badge/LINKEDIN-27272A?style=for-the-badge&logo=linkedin&logoColor=E4E4E7" alt="LinkedIn" /></a>
 <a href="mailto:mikkilikarthik0706@gmail.com"><img src="https://img.shields.io/badge/EMAIL-3F3F46?style=for-the-badge&logo=gmail&logoColor=E4E4E7" alt="Email" /></a>
 <a href="https://mikkilikarthik0706-tech.github.io/n8n-workflow-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-52525B?style=for-the-badge&logo=googlechrome&logoColor=E4E4E7" alt="Portfolio" /></a>
 <a href="https://instagram.com/themkarthik"><img src="https://img.shields.io/badge/INSTAGRAM-18181B?style=for-the-badge&logo=instagram&logoColor=E4E4E7" alt="Instagram" /></a>
-
